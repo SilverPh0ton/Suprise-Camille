@@ -2,7 +2,7 @@ import {getState, patchState, signalStore, withComputed, withHooks, withMethods,
 import {effect, inject} from '@angular/core';
 import {MessageService} from 'primeng/api';
 
-const code = ['R', 'L', 'S', 'P', 'O', 'J'];
+const code = ['K', 'T', 'D', 'Y', 'V', 'B'];
 
 type ProgressState = {
   lettersUnlocked: boolean[];
