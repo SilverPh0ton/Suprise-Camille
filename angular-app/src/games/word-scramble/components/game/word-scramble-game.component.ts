@@ -1,4 +1,4 @@
-import {Component, computed, inject, OnInit, signal, ChangeDetectionStrategy} from '@angular/core';
+import {ChangeDetectionStrategy, Component, computed, inject, OnInit, signal} from '@angular/core';
 import {FormsModule} from '@angular/forms';
 import {InputText} from 'primeng/inputtext';
 import {Button} from 'primeng/button';
@@ -24,21 +24,27 @@ export class WordScrambleGame implements OnInit {
 
   private setId: number = 1;
   private sourcesMap: Record<number, string[]> = {
-    1: ['loup', 'cerf', 'requin', 'souris', 'girafe', 'moustique', 'mouche', 'morue'],
-    2: ['pain', 'amande', 'champignon', 'aubergine', 'brocoli', 'fromage', 'poivron', 'agrumes'],
-    3: ['camion', 'train', 'tricycle', 'radeau', 'dirigeable', 'tramway', 'hydravion', 'snowboard'],
-    4: ['mari', 'neveu', 'jumelle', 'cousine', 'soeur', 'gendre', 'tante', 'enfant'],
-    5: ['chef', 'plombier', 'opticienne', 'astronome', 'musicienne', 'chimiste', 'forgeron', 'psychologue'],
-    6: ['peau', 'visage', 'poignet', 'abdomen', 'jambe', 'estomac', 'poitrine', 'cuisse']
+    1: ['ceviche', 'cuzco', 'salkantay', 'alpaca', 'condor', 'amazonie', 'quechua', 'humantay'],
+    2: ['laine', 'crochet', 'maille', 'puzzle', 'bordure', 'piano', 'sudoku', 'partition'],
+    3: ['stethoscope', 'leptospirose', 'clinique', 'castration', 'coussinets', 'seringue', 'consultation', 'catheter'],
+    4: ['loup', 'cerf', 'requin', 'souris', 'girafe', 'moustique', 'mouche', 'morue'],
+    5: ['pain', 'amande', 'champignon', 'aubergine', 'brocoli', 'fromage', 'poivron', 'agrumes'],
+    6: ['camion', 'train', 'tricycle', 'radeau', 'dirigeable', 'tramway', 'hydravion', 'snowboard'],
+    7: ['mari', 'neveu', 'jumelle', 'cousine', 'soeur', 'gendre', 'tante', 'enfant'],
+    8: ['chef', 'plombier', 'opticienne', 'astronome', 'musicienne', 'chimiste', 'forgeron', 'psychologue'],
+    9: ['peau', 'visage', 'poignet', 'abdomen', 'jambe', 'estomac', 'poitrine', 'cuisse']
   }
 
   private categoryMap: Record<number, string> = {
-    1: 'Animaux',
-    2: 'Nouritures',
-    3: 'Transports',
-    4: 'Famille',
-    5: 'Professions',
-    6: 'Coprs humain',
+    1: 'Pérou',
+    2: 'Loisir',
+    3: 'Médecine vétérinaire',
+    4: 'Animaux',
+    5: 'Nouritures',
+    6: 'Transports',
+    7: 'Famille',
+    8: 'Professions',
+    9: 'Coprs humain',
   }
   protected value = signal('');
   protected wrongAnswer = signal(false);
